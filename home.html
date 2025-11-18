@@ -1,0 +1,159 @@
+<!DOCTYPE html> 
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> 
+    <title>Trang Chủ</title> 
+    <link rel="stylesheet" href="header.css"> <!-- File CSS cho phần header -->
+    <link rel="stylesheet" href="main.css"> <!-- File CSS cho phần main -->
+    <style>
+     /* Tạo một khoảng trống cho iframe và điều chỉnh kích thước của nó */
+     #content {
+        width: 100%;
+        height: 600px;
+         border: none;
+        }
+    </style>
+</head>
+
+<body> <!-- Bắt đầu nội dung trang -->
+
+    <header> <!-- Khu vực đầu trang: logo + menu + banner -->
+        <div class="navbar"> <!-- Thanh điều hướng -->
+
+            <div class="logo"> <!-- Logo trang -->
+                <a href="#">ACADEMICS</a> <!-- Nhấp để về đầu trang -->
+            </div>
+
+            <nav> <!-- Menu điều hướng chính -->
+                <ul>
+                    <li><a href="#">Home</a></li> <!-- Mục trang chủ -->
+                    <li><a href="#">Pages</a></li> <!-- Trang phụ -->
+                    <li><a href="courses.html" target="content">Courses</a></li> <!-- Khóa học -->
+                    <li><a href="#">Research</a></li> <!-- Nghiên cứu -->
+                    <li><a href="news.html" target="content">News</a></li> <!-- Tin tức -->
+                    <li><a href="#">Gallery</a></li> <!-- Thư viện ảnh -->
+                    <li><a href="#">Contact</a></li> <!-- Liên hệ -->
+                </ul>
+            </nav>
+
+            <a href="#" class="apply-btn">Apply Now</a> <!-- Nút đăng ký -->
+        </div>
+
+        <div class="hero"> <!-- Banner lớn giữa trang -->
+            <h1>Best Education Into PHP</h1> <!-- Tiêu đề lớn -->
+            <p>Enjoy dummy text of the printing and typesetting industry.</p> <!-- Mô tả -->
+            <a href="#" class="start-course">Start A Course</a> <!-- Nút bắt đầu khóa học -->
+        </div>
+
+        <div class="info-row"> <!-- Hàng 3 ô thông tin -->
+            
+            <div class="info-box"> <!-- Ô 1 -->
+                <img src="icon1.jpg" alt="Scholarship Facility"> <!-- Icon -->
+                <h3>Scholarship Facility</h3> <!-- Tiêu đề ô -->
+                <p>Enjoy dummy text printing typesetting industry.</p> <!-- Nội dung -->
+            </div>
+
+            <div class="info-box"> <!-- Ô 2 -->
+                <img src="icon2.jpg" alt="Skilled Lecturers">
+                <h3>Skilled Lecturers</h3>
+                <p>Enjoy dummy text printing typesetting industry.</p>
+            </div>
+
+            <div class="info-box"> <!-- Ô 3 -->
+                <img src="icon3.jpg" alt="Book Library & Store">
+                <h3>Book Library & Store</h3>
+                <p>Enjoy dummy text printing typesetting industry.</p>
+            </div>
+
+        </div> <!-- Kết thúc info-row -->
+    </header> <!-- Kết thúc header -->
+
+    <main> <!-- Nội dung chính của trang -->
+
+        <section id="courses"> <!-- Khu vực khóa học -->
+            <h2>OUR MAIN COURSES</h2> <!-- Tiêu đề -->
+            <p>Explore our range of courses designed to give you the best education in various fields of study</p>
+
+            <div class="course-container"> <!-- Khung chứa nhiều khóa học -->
+
+                <div class="course-item"> <!-- Một khóa học -->
+                    <img src="image1.jpg" alt="Electrical Engineering">
+                    <p class="course-science">Science</p> <!-- Nhãn ngành -->
+                    <h3>Electrical Engineering</h3>
+                    <p>Learn the fundamentals of electrical systems...</p>
+                    <a href="#">APPLY NOW</a>
+                </div>
+
+                <div class="course-item">
+                    <img src="image2.jpg" alt="Computer Engineering">
+                    <p class="course-science">Science</p>
+                    <h3>Computer Engineering</h3>
+                    <p>A course focused on designing, developing...</p>
+                    <a href="#">APPPLY NOW</a> <!-- bị dư chữ P -->
+                </div>
+
+                <div class="course-item">
+                    <img src="image3.jpg" alt="Law">
+                    <p class="course-science">Law</p>
+                    <h3>Law</h3>
+                    <p>A course covering the fundamentals of legal systems...</p>
+                    <a href="#">APPLY NOW</a>
+                </div>
+
+                <div class="course-item">
+                    <img src="image4.jpg" alt="Master of Arts">
+                    <p class="course-science">Arts</p>
+                    <h3>Master of Arts</h3>
+                    <p>A graduate program focusing on advanced studies...</p>
+                    <a href="#">APPLY NOW</a>
+                </div>
+
+                <div class="course-item">
+                    <img src="image5.jpg" alt="Business Strategy">
+                    <p class="course-science">Business</p>
+                    <h3>Business Strategy</h3>
+                    <p>A course focused on developing strategies...</p>
+                    <a href="#">APPLY NOW</a>
+                </div>
+
+                <div class="course-item">
+                    <img src="image6.jpg" alt="Mechanical Engineering">
+                    <p class="course-science">Science</p>
+                    <h3>Mechanical Engineering</h3>
+                    <p>A course focused on the design, analysis...</p>
+                    <a href="#">APPLY NOW</a>
+                </div>
+
+            </div> <!-- Kết thúc container khóa học -->
+        </section>
+
+        <section id="lecturers"> <!-- Khu vực giảng viên -->
+            <h2>Our Skilled Lecturers</h2>
+
+            <div class="lecturer-container"> <!-- Khung chứa các giảng viên -->
+
+                <div class="lecturer"> <!-- Giảng viên 1 -->
+                    <img src="lecturer1.jpg" alt="Rosy Jenner">
+                    <h3>Rosy Jenner</h3>
+                </div>
+
+                <div class="lecturer"> <!-- Giảng viên 2 -->
+                    <img src="lecturer2.jpg" alt="Mike Hussy">
+                    <h3>Cristiano Ronaldo</h3> <!-- Tên mẫu -->
+                </div>
+
+                <div class="lecturer"> <!-- Giảng viên 3 -->
+                    <img src="lecturer3.jpg" alt="Daisy Miller">
+                    <h3>Messi</h3>
+                </div>
+
+            </div> <!-- Kết thúc lecturer-container -->
+        </section>
+    </main>
+
+    <footer> 
+
+    </footer>
+
+</body>
+</html>

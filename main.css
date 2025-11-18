@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif; /* Chọn font chữ */
+  margin: 0; /* Xóa khoảng cách mặc định */
+  padding: 0; /* Xóa khoảng cách trong */
+}
+
+#courses {
+  width: 85%; /* Chiều rộng khối nội dung */
+  margin: 50px auto; /* Căn giữa + tạo khoảng cách trên dưới */
+}
+
+#courses h2 {
+  font-size: 1.8rem; /* Kích thước chữ(1 rem = 16px) */
+  font-weight: bold; /* Chữ đậm */
+  text-transform: uppercase; /* Viết hoa toàn bộ */
+}
+
+#courses p {
+  color: #666; /* Màu chữ xám */
+  margin-bottom: 30px; /* Khoảng cách dưới */
+}
+
+/* ===== Lưới khóa học ===== */
+.course-container {
+  display: flex; /* Dùng layout Flexbox(co giãn khi màn hình thay đổi) */
+  flex-wrap: wrap; /* Tự xuống hàng khi không đủ chỗ */
+  justify-content: space-between; /* Dãn đều các item */
+  gap: 25px; /* Khoảng cách giữa các khối */
+}
+/*các phần tử con*/
+.course-item {
+  flex: 0/*phóng to*/ 0/*co nhỏ*/ 30%;/*chiều ngang*/ /* Mỗi khối chiếm 32% chiều ngang */
+  background: #fff; /* Nền trắng */
+  border: 1px solid #ddd; /* Tạo viền mỏng màu xám */
+  border-radius: 6px; /* Bo tròn các góc */
+  overflow: hidden; /* Ẩn phần bị tràn */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Đổ bóng nhẹ */
+  transition: transform 0.3s ease; /*  tạo hiệu ứng mượt mà khi hover */
+}
+
+.course-item:hover {
+  transform: translateY(-5px); /* Hiệu ứng nhấc khối lên theo chiều dọc*/
+}
+
+.course-item img {
+  width: 100%; /* Ảnh rộng bằng khối */
+  height: 200px; /* Chiều cao cố định */
+  object-fit: cover; /* ảnh bao phủ toàn khung, cắt những phần thừa để vừa khung*/
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {/*media query*/
+  .course-item {
+    flex: 0 0 48%; /* Mỗi item chiếm 50% màn hình Tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .course-item {
+    flex: 0 0 100%; /* Trên điện thoại chiếm 100% màn hình */
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Courses</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #fafafa;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2b3d8f;
+        }
+
+        .course-list {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .course-item {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .course-item img {
+            width: 100%;
+            height:200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .course-item h3 {
+            margin: 10px 0 5px;
+            color: #444;
+        }
+
+        .course-item p {
+            color: #666;
+        }
+
+        .course-item a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #2b3d8f;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .course-item a:hover {
+            background: #1a2a6b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Danh Sách Khóa Học</h1>
+
+    <div class="course-list">
+
+        <div class="course-item">
+            <img src="image1.jpg" alt="Electrical Engineering">
+            <h3>Electrical Engineering</h3>
+            <p>Learn the fundamentals of electrical systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <div class="course-item">
+            <img src="image2.jpg" alt="Computer Engineering">
+            <h3>Computer Engineering</h3>
+            <p>Design and develop modern computing systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <div class="course-item">
+            <img src="image3.jpg" alt="Law">
+            <h3>Law</h3>
+            <p>Study the foundations of global legal systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
